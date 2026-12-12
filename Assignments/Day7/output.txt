@@ -1,0 +1,169 @@
+Enter the 1th element >>> Do you wish to continue inserting new nodes?
+Enter "0" to stop insertion
+Enter any other key to keep on inserting...
+Enter the 2th element >>> Do you wish to continue inserting new nodes?
+Enter "0" to stop insertion
+Enter any other key to keep on inserting...
+Enter the 3th element >>> Do you wish to continue inserting new nodes?
+Enter "0" to stop insertion
+Enter any other key to keep on inserting...
+Enter the 4th element >>> Do you wish to continue inserting new nodes?
+Enter "0" to stop insertion
+Enter any other key to keep on inserting...
+Enter the 5th element >>> Do you wish to continue inserting new nodes?
+Enter "0" to stop insertion
+Enter any other key to keep on inserting...
+Enter the 6th element >>> Do you wish to continue inserting new nodes?
+Enter "0" to stop insertion
+Enter any other key to keep on inserting...
+Enter the 7th element >>> Do you wish to continue inserting new nodes?
+Enter "0" to stop insertion
+Enter any other key to keep on inserting...
+
+Linked List creation completed
+
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERATION]] TRADITIONAL DISPLAY
+23
+32
+16
+-2
+56
+110
+-161
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERATION]] RECURSIVE DISPLAY
+23
+32
+16
+-2
+56
+110
+-161
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERATION]] DELETION by position, length = 7
+Enter the position of node : 
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERATION]] DELETION by position, length = 6
+Enter the position of node : 
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERATION]] TRADITIONAL DISPLAY
+23
+16
+-2
+56
+110
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERATION]] SEARCHING
+Enter the element to search : Element 16 is found at position = 2
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERTION]] REVERSE PRINTING
+110
+56
+-2
+16
+Original linked list unchanged :
+23
+16
+-2
+56
+110
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+[[OPERATION]] REVERSE ENTIRE LINKED LIST
+Original linked list is reversed :
+110
+56
+-2
+16
+23
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : 
+Kindly enter a valid option from menu!
+
+**************** MENU *****************
+Enter 1 for display
+Enter 2 for recursive display
+Enter 3 for deletion w.r.t position
+Enter 4 for searching an element
+Enter 5 for reverse print
+Enter 6 to reverse the linked list
+Enter 0 to exit from the menu
+Enter your choice : Exit
