@@ -53,6 +53,7 @@ void deletion2(int elem, int* arr, int* length) {
       deletion1(i, arr, length);
       *length--;
     }
+  printf("Deletion was successful\n\n");
 }
 void linear_search(int elem, int* arr, int length) {
   int i=0;
@@ -110,7 +111,8 @@ int main() {
     while(getchar()!='\n');
     switch(choice) {
       case 1 : {
-        /*insertion*/;
+        /*insertion*/
+        printf("[[OPERATION]] INSERTION\n");
         int elem, index;
         printf("Enter the element to enter : ");
         scanf("%d", &elem);
@@ -122,6 +124,7 @@ int main() {
       case 2 : {
         /*deletion by given position*/
         int index;
+        printf("[[OPERATION]] DELETION (by position)\n");
         printf("Enter the index of deletion : ");
         scanf("%d", &index);
         deletion1(index, arr, &length);
@@ -130,6 +133,7 @@ int main() {
       case 3 : {
         /*deletion by given item*/
         int elem;
+        printf("[[OPERATION]] DELETION (by item)\n");
         printf("Enter the element to be deleted : ");
         scanf("%d", &elem);
         deletion2(elem, arr, &length);
@@ -138,6 +142,7 @@ int main() {
       case 4 : {
         /*linear search*/
         int elem;
+        printf("[[OPERATION]] LINEAR SEARCH\n");
         printf("enter the element to search : ");
         scanf("%d", &elem);
         linear_search(elem, arr, length);
@@ -146,6 +151,7 @@ int main() {
       case 5 : {
         /*binary search*/
         int elem;
+        printf("[[OPERATION]] BINARY SEARCH\n");
         printf("enter the element to search : ");
         scanf("%d", &elem);
         binary_search(elem, arr, length, 0, N);
@@ -153,6 +159,7 @@ int main() {
       }
       case 6 : {
         /*display*/
+        printf("[[OPERATION]] DISPLAY\n");
         display(arr, length);
         break;
       }
@@ -162,6 +169,6 @@ int main() {
         printf("Exit from MENU\nHave a nice day\n");
       }
     } 
-  } while(flag!=0);
+  } while(flag);
   return 0;
 }
