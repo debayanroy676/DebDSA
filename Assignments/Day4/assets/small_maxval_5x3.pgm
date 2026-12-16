@@ -1,0 +1,7 @@
+P2
+# Tests a maximum intensity other than 255
+5 3
+100
+0 10 25 50 100
+100 75 50 25 0
+20 40 60 80 100

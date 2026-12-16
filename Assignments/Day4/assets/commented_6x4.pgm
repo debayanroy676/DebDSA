@@ -1,0 +1,9 @@
+P2
+# PGM parser test: comments can appear in the header
+6 4
+# Maximum intensity is 15 in this example
+15
+0 1 2 3 4 5
+5 4 3 2 1 0
+0 3 6 9 12 15
+15 12 9 6 3 0

@@ -1,0 +1,43 @@
+Enter the length of the array : Input 1 >>> Input 2 >>> Input 3 >>> Input 4 >>> Input 5 >>> [98, 64, -1, 73, 123]
+*********** MENU *************
+1. for selection sort
+2. for bubble sort
+3. for insertion sort
+Any other selection will exit
+Enter your choice : ********** SELECTION SORT ***********
+[-1, 64, 73, 98, 123]
+*********** MENU *************
+1. for selection sort
+2. for bubble sort
+3. for insertion sort
+Any other selection will exit
+Enter your choice : *********** BUBBLE SORT ***********
+Select 1 for Traditional Bubble Sort
+Select 2 for improved Bubble Sort
+Enter any other number for exit
+Enter your choice : ********** TRADITIONAL BUBBLE SORT *************
+[-1, 64, 73, 98, 123]
+*********** MENU *************
+1. for selection sort
+2. for bubble sort
+3. for insertion sort
+Any other selection will exit
+Enter your choice : *********** BUBBLE SORT ***********
+Select 1 for Traditional Bubble Sort
+Select 2 for improved Bubble Sort
+Enter any other number for exit
+Enter your choice : ********** MODIFIED BUBBLE SORT ***********
+[-1, 64, 123, 73, 98]
+*********** MENU *************
+1. for selection sort
+2. for bubble sort
+3. for insertion sort
+Any other selection will exit
+Enter your choice : ********** INSERTION SORT ************
+[-1, 64, 73, 98, 123]
+*********** MENU *************
+1. for selection sort
+2. for bubble sort
+3. for insertion sort
+Any other selection will exit
+Enter your choice : Exiting Application

@@ -27,7 +27,7 @@ void bubble_sort1(int*arr, int N) {
 	int i, j;
 	for(i=0; i<N; i++) {
 		for(j=0; j<N; j++) {
-			if(*(arr+i)>*(arr+j)) {
+			if(*(arr+i)<*(arr+j)) {
 				int temp = *(arr+i);
 				*(arr+i) = *(arr+j);
 				*(arr+j) = temp;
@@ -40,7 +40,7 @@ void bubble_sort2(int*arr, int N) {
 	int i, j;
 	for(i=0; i<N; i++) {
 		for(j=0; j<N-i; j++) {
-			if(*(arr+i)>*(arr+j)) {
+			if(*(arr+i)<*(arr+j)) {
 				int temp = *(arr+i);
 				*(arr+i) = *(arr+j);
 				*(arr+j) = temp;
@@ -84,6 +84,7 @@ int main() {
 		scanf("%d", &ch);
 		switch(ch) {
 			case 1: {
+				printf("********** SELECTION SORT ***********\n");
 				int arr_[N];
 				copy(arr, arr_, N);
 				selection_sort(arr_, N);
@@ -96,15 +97,17 @@ int main() {
 				printf("Select 2 for improved Bubble Sort\n");
 				printf("Enter any other number for exit\n");
 				printf("Enter your choice : ");
-				scanf("%d",&ch_);
+				scanf("%d",&ch_); while(getchar()!='\n');
 				switch (ch_){
 					case 1: {
+						printf("********** TRADITIONAL BUBBLE SORT *************\n");
 						int arr_[N];
 						copy(arr, arr_, N);
 						bubble_sort1(arr_, N);
 						break;
 					}
 					case 2: {
+						printf("********** MODIFIED BUBBLE SORT ***********\n");
 						int arr_[N];
 						copy(arr, arr_, N);
 						bubble_sort2(arr_, N);
@@ -113,15 +116,17 @@ int main() {
 					default :
 					printf("Exit for Bubble Sort Menu\n");
 				}
+				break;
 			}
 			case 3: {
+				printf("********** INSERTION SORT ************\n");
 				int arr_[N];
 				copy(arr, arr_, N);
 				insertion_sort(arr_, N);
 				break;
 			}
 			default: {
-				printf("Exiting Application");
+				printf("Exiting Application\n");
 				flag = 0;
 			}	
 		}
